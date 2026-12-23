@@ -1,27 +1,114 @@
-.skills {
-  position: absolute;
-  left: -5%;
-  animation: slideIt 20s linear;
+:root {
+  --bg-page: #4f7fd8;
+  --bg-frame: #0f172a;
+  --bg-nav: rgba(255, 255, 255, 0.94);
+  --shadow-frame: 0 18px 40px rgba(15, 23, 42, 0.35);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: linear-gradient(160deg, var(--bg-page) 0%, #3b63b5 100%);
+  min-height: 100vh;
+}
+
+.portfolio-nav {
+  background-color: var(--bg-nav);
+  backdrop-filter: blur(8px);
+  box-shadow: 0 2px 12px rgba(15, 23, 42, 0.12);
+}
+
+.social-nav .nav-link {
+  font-size: 1.15rem;
+  padding-inline: 0.5rem;
 }
 
 .frame {
-  margin: 0% 5% 2% 5% ;
-  padding: 2%;
-  border: 2px solid white;
-  background-color: black;
-  box-shadow: 10px 10px 10px;
-  color: white
+  padding: clamp(1rem, 3vw, 2rem);
+  border: 2px solid rgba(255, 255, 255, 0.9);
+  background-color: var(--bg-frame);
+  box-shadow: var(--shadow-frame);
+  color: #f8fafc;
 }
 
-/* ul {
-  color: white;
-} */
+.letter-spaced {
+  letter-spacing: 0.12em;
+}
 
-/* .navtab{
-  margin: 0% 8% 0% 5%;
-  background-color: black;
-} */
+.hero-summary {
+  color: #cbd5e1;
+  max-width: 60ch;
+}
 
-body {
-  background-color: cornflowerblue;
+.profile-photo {
+  border: 3px solid rgba(255, 255, 255, 0.25);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45);
+  object-fit: cover;
+}
+
+.content-sheet {
+  color: #1e293b;
+}
+
+.portfolio-section,
+#education,
+#certifications {
+  scroll-margin-top: 5.5rem;
+}
+
+.section-heading {
+  color: #0f172a;
+  font-weight: 700;
+}
+
+.company-logo {
+  height: 30px;
+  width: auto;
+  object-fit: contain;
+}
+
+.detail-list {
+  padding-left: 1.25rem;
+}
+
+.detail-list li + li {
+  margin-top: 0.35rem;
+}
+
+.project-card {
+  border: 1px solid rgba(15, 23, 42, 0.1);
+}
+
+.skill-badge {
+  background-color: #0f172a;
+  color: #f8fafc;
+  font-weight: 500;
+  padding: 0.45em 0.8em;
+}
+
+.tool-badge {
+  background-color: #e2e8f0;
+  color: #0f172a;
+  font-weight: 500;
+  padding: 0.45em 0.8em;
+}
+
+@media (max-width: 991.98px) {
+  .hero-summary {
+    margin-inline: auto;
+  }
+
+  .social-nav {
+    margin-top: 0.5rem;
+    padding-top: 0.5rem;
+    border-top: 1px solid rgba(15, 23, 42, 0.1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 }
