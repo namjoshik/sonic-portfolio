@@ -27,6 +27,15 @@ p{
   border-right: 0.75px solid black;
 }
 
+@media (max-width: 991.98px) {
+  #skills {
+    border-right: none;
+    border-bottom: 0.75px solid black;
+    margin-bottom: 10px;
+    padding-bottom: 10px;
+  }
+}
+
 footer{
   text-align: center;
   font-size: 1.5em;

@@ -2,7 +2,7 @@
   .social_media {
       display: grid;
       grid-template-columns: 1fr;
-      gap: -1px;
+      gap: 0;
       grid-template-rows: 1px 1px 1px;
     }
 
